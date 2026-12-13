@@ -1,0 +1,15 @@
+[package]
+name = "ncm-kaggle-stream"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ncm-core-types = { path = "../ncm-core-types" }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+bytes = { workspace = true }
+futures-util = { workspace = true }
+csv = { workspace = true }
+serde = { workspace = true }
+anyhow = { workspace = true }
+zip = { workspace = true }

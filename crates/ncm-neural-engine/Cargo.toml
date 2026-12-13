@@ -1,0 +1,8 @@
+﻿[package]
+name = "ncm-neural-engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ncm-core-types = { path = "../ncm-core-types" }
+anyhow = { workspace = true }

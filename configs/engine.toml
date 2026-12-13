@@ -1,0 +1,9 @@
+[memory]
+max_ram_buffer_mb = 256
+batch_size = 512
+channel_capacity = 4
+
+[model]
+concept_embed_dim = 128
+max_concepts = 100000
+learning_rate = 0.001

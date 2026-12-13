@@ -1,0 +1,7 @@
+﻿/target
+.env
+web-client/metrics.json
+*.safetensors
+*.bin
+*.zip
+*.csv

@@ -1,0 +1,7 @@
+[package]
+name = "ncm-bandit-router"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ncm-core-types = { path = "../ncm-core-types" }

@@ -1,0 +1,84 @@
+﻿{
+  "concepts": [
+    {
+      "id": 101,
+      "domain": "Logika & Koding",
+      "title": "Variabel & Tipe Data Dasar",
+      "difficulty": 0.2,
+      "summary": "Variabel adalah wadah penyimpanan nilai di memori program. Memilih tipe data yang tepat (angka bulat, desimal, atau teks) mencegah pemborosan memori dan error kalkulasi.",
+      "question": "Jika Anda ingin menyimpan harga barang Rp 15.500 untuk dihitung total belanjanya, tipe data mana yang paling tepat?",
+      "options": ["Teks (String)", "Angka (Integer / Float)", "Boolean (Benar/Salah)"],
+      "answer_index": 1
+    },
+    {
+      "id": 102,
+      "domain": "Logika & Koding",
+      "title": "Percabangan Kondisional (If-Else)",
+      "difficulty": 0.35,
+      "summary": "Percabangan memungkinkan program mengambil keputusan berbeda berdasarkan syarat logika tertentu, seperti mengecek apakah saldo mencukupi sebelum transaksi.",
+      "question": "Sebuah sistem memberi diskon jika belanja >= Rp 100.000. Jika pembeli belanja tepat Rp 100.000, kondisi apa yang dieksekusi?",
+      "options": ["Blok diskon dijalankan", "Blok else dijalankan", "Program berhenti error"],
+      "answer_index": 0
+    },
+    {
+      "id": 103,
+      "domain": "Logika & Koding",
+      "title": "Perulangan & Efisiensi Proses",
+      "difficulty": 0.55,
+      "summary": "Perulangan (Loop) memproses ribuan data secara otomatis tanpa menulis kode berulang, namun harus memiliki batas berhenti agar tidak memicu infinite loop.",
+      "question": "Apa risiko utama jika kondisi berhenti di dalam perulangan 'while' tidak pernah terpenuhi?",
+      "options": ["Program berjalan lebih cepat", "Aplikasi macet / konsumsi CPU 100%", "Data otomatis tersimpan"],
+      "answer_index": 1
+    },
+    {
+      "id": 201,
+      "domain": "Ekonomi & Kas UMKM",
+      "title": "Pemisahan Kas Pribadi & Usaha",
+      "difficulty": 0.25,
+      "summary": "Mencampur uang belanja dapur dengan uang modal warung membuat pemilik usaha tidak sadar bahwa modalnya sebenarnya sedang tergerus.",
+      "question": "Langkah pertama paling sehat saat warung mendapat pemasukan harian Rp 500.000 adalah?",
+      "options": ["Langsung dipakai kebutuhan pribadi", "Pisahkan modal pokok & catat di buku kas usaha", "Dibagikan seluruhnya sebagai keuntungan"],
+      "answer_index": 1
+    },
+    {
+      "id": 202,
+      "domain": "Ekonomi & Kas UMKM",
+      "title": "Menghitung Harga Pokok Penjualan (HPP)",
+      "difficulty": 0.45,
+      "summary": "HPP mencakup seluruh biaya bahan baku, kemasan, dan gas/listrik per unit produk. Menjual di bawah HPP berarti rugi di setiap transaksi.",
+      "question": "Biaya bahan + kemasan 1 porsi kopi adalah Rp 6.000, dan biaya gas/listrik per porsi Rp 1.000. Berapa HPP per porsi?",
+      "options": ["Rp 5.000", "Rp 6.000", "Rp 7.000"],
+      "answer_index": 2
+    },
+    {
+      "id": 203,
+      "domain": "Ekonomi & Kas UMKM",
+      "title": "Titik Impas (Break-Even Point)",
+      "difficulty": 0.65,
+      "summary": "Titik impas adalah jumlah minimal produk yang harus terjual agar seluruh biaya tetap (sewa tempat, gaji) dan biaya bahan tertutup.",
+      "question": "Jika untung bersih per produk Rp 5.000 dan biaya sewa tempat Rp 1.000.000/bulan, berapa produk minimal terjual agar impas?",
+      "options": ["100 produk", "200 produk", "500 produk"],
+      "answer_index": 1
+    },
+    {
+      "id": 301,
+      "domain": "Literasi Digital & Keamanan",
+      "title": "Deteksi Tautan Phishing & File APK",
+      "difficulty": 0.3,
+      "summary": "Penipu sering mengirim file berakhiran .apk dengan kedok undangan pernikahan atau resi paket untuk mencuri kode OTP perbankan di ponsel.",
+      "question": "Anda menerima pesan WhatsApp berisi file 'Undangan_Nikah.apk' dari nomor tak dikenal. Tindakan paling aman adalah?",
+      "options": ["Instal untuk melihat isinya", "Hapus pesan & jangan pernah menginstal file APK", "Teruskan ke grup keluarga"],
+      "answer_index": 1
+    },
+    {
+      "id": 302,
+      "domain": "Literasi Digital & Keamanan",
+      "title": "Perlindungan Kode OTP & 2FA",
+      "difficulty": 0.4,
+      "summary": "Kode OTP adalah kunci brankas digital. Pihak bank, e-commerce, maupun operator resmi tidak pernah meminta kode OTP melalui telepon atau chat.",
+      "question": "Seseorang mengaku petugas bank meminta 6 digit kode SMS untuk membatalkan transaksi palsu. Apa yang harus dilakukan?",
+      "options": ["Berikan segera agar transaksi batal", "Tutup telepon & jangan berikan kode ke siapa pun", "Kirim tangkapan layar SMS-nya"],
+      "answer_index": 1
+    }
+  ]
+}

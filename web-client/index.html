@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKAL-NCM | Asisten Belajar Adaptif Masyarakat</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>AKAL-NCM</h1>
+            <p class="subtitle">Sistem Pembelajaran Adaptif Berbasis Next Concept Model &amp; Kurva Memori</p>
+        </div>
+        <div class="badge" id="statusBadge">Menghubungkan Engine...</div>
+    </header>
+
+    <!-- BAGIAN 1: APLIKASI UTAMA UNTUK MASYARAKAT -->
+    <section class="learn-workspace">
+        <div class="card learn-card">
+            <div class="learn-header">
+                <span class="domain-pill" id="conceptDomain">Memuat Domain...</span>
+                <span class="diff-pill" id="conceptDiff">Kesulitan: -</span>
+            </div>
+            <h2 id="conceptTitle" class="concept-heading">Memuat Materi Konsep...</h2>
+            <p id="conceptSummary" class="concept-summary"></p>
+
+            <div class="quiz-box">
+                <p class="quiz-label">Uji Pemahaman Singkat:</p>
+                <p id="conceptQuestion" class="quiz-question"></p>
+                <div id="optionsContainer" class="options-list"></div>
+                <div id="feedbackBanner" class="feedback-banner hidden"></div>
+            </div>
+
+            <div class="time-sim-row">
+                <span>Simulasi Jeda Waktu Belajar (Uji Kurva Lupa):</span>
+                <div class="time-buttons">
+                    <button class="btn-ghost active" data-sec="60">Baru Saja (1 Mnt)</button>
+                    <button class="btn-ghost" data-sec="86400">Besok (24 Jam)</button>
+                    <button class="btn-ghost" data-sec="259200">3 Hari Kemudian</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card ai-brain-card">
+            <h2>Evaluasi Otak AKAL-NCM</h2>
+            <p class="muted-small">AI menghitung probabilitas penguasaan dan memilih konsep berikutnya agar Anda tetap di zona fokus optimal.</p>
+
+            <div class="meter-group">
+                <div class="meter-label">
+                    <span>Penguasaan Konsep Ini</span>
+                    <strong id="userMasteryVal">-</strong>
+                </div>
+                <div class="meter-bar"><div id="userMasteryFill" class="meter-fill green" style="width: 0%"></div></div>
+            </div>
+
+            <div class="meter-group">
+                <div class="meter-label">
+                    <span>Daya Ingat Memori (Hawkes)</span>
+                    <strong id="userRetentionVal">-</strong>
+                </div>
+                <div class="meter-bar"><div id="userRetentionFill" class="meter-fill blue" style="width: 0%"></div></div>
+            </div>
+
+            <div class="next-step-box">
+                <span class="label">Rekomendasi Konsep Berikutnya:</span>
+                <strong id="nextConceptName">-</strong>
+                <p id="nextConceptReason" class="reason-text">-</p>
+                <button id="btnNextConcept" class="btn-primary">Lanjut ke Konsep Rekomendasi &rarr;</button>
+            </div>
+
+            <div class="topic-switcher">
+                <span class="label">Pilih Jalur Belajar Mandiri:</span>
+                <div id="topicChips" class="chips-wrap"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN 2: TELEMETRI & GRAFIK MODEL (SUDAH DIHALUSKAN) -->
+    <h3 class="section-divider">Telemetri Pelatihan Model &amp; Analisis Memori</h3>
+
+    <section class="kpi-grid">
+        <div class="card">
+            <span class="label">Dataset Terlatih (Shuffled)</span>
+            <strong id="kpiRows">0</strong>
+        </div>
+        <div class="card">
+            <span class="label">Smoothed BCE Loss</span>
+            <strong id="kpiLoss">0.0000</strong>
+        </div>
+        <div class="card">
+            <span class="label">Smoothed Akurasi</span>
+            <strong id="kpiAcc">0.0%</strong>
+        </div>
+        <div class="card">
+            <span class="label">Graf Pengetahuan</span>
+            <strong id="kpiGraph">0 Node / 0 Edge</strong>
+        </div>
+    </section>
+
+    <section class="charts-grid">
+        <div class="card chart-box">
+            <h2>Kurva Pembelajaran Model (Smoothed EMA)</h2>
+            <canvas id="learningChart" width="600" height="270"></canvas>
+            <div class="legend">
+                <span><i class="dot loss"></i> BCE Loss (Turun Stabil)</span>
+                <span><i class="dot acc"></i> Akurasi Model (%)</span>
+            </div>
+        </div>
+
+        <div class="card chart-box">
+            <h2>Simulasi Kurva Lupa Hawkes: R(t) = e^(-&lambda;t)</h2>
+            <canvas id="hawkesChart" width="600" height="270"></canvas>
+            <div class="slider-row">
+                <label for="diffSlider">Tingkat Kesulitan Materi: <b id="diffVal">0.50</b></label>
+                <input type="range" id="diffSlider" min="0.1" max="1.0" step="0.05" value="0.50">
+            </div>
+        </div>
+    </section>
+
+    <script src="/app.js"></script>
+</body>
+</html>

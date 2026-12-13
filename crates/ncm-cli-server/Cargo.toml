@@ -1,0 +1,16 @@
+﻿[package]
+name = "ncm-cli-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ncm-core-types = { path = "../ncm-core-types" }
+ncm-kaggle-stream = { path = "../ncm-kaggle-stream" }
+ncm-concept-graph = { path = "../ncm-concept-graph" }
+ncm-neural-engine = { path = "../ncm-neural-engine" }
+ncm-bandit-router = { path = "../ncm-bandit-router" }
+tokio = { workspace = true }
+dotenvy = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

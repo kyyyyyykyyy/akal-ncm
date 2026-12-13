@@ -1,0 +1,28 @@
+﻿[workspace]
+resolver = "2"
+members = [
+    "crates/ncm-core-types",
+    "crates/ncm-kaggle-stream",
+    "crates/ncm-concept-graph",
+    "crates/ncm-neural-engine",
+    "crates/ncm-bandit-router",
+    "crates/ncm-cli-server",
+]
+
+[workspace.dependencies]
+tokio = { version = "1.40", features = ["rt-multi-thread", "macros", "sync", "io-util", "net"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+dotenvy = "0.15"
+bytes = "1.7"
+futures-util = "0.3"
+csv = "1.3"
+petgraph = "0.6"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[profile.dev]
+opt-level = 1
+debug = false
+incremental = true
